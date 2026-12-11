@@ -1,0 +1,213 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f6f1ea;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page {
+    width: 75%;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: #5c3a2e;
+    border-radius: 16px;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #d9c3b0;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.nav a {
+    display: inline-block;
+    padding: 8px 16px;
+    margin-bottom: 10px;
+    border-radius: 16px;
+    background-color: #8a5f45;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.section {
+    background-color: white;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 20px;
+    overflow: hidden;
+
+}
+
+.line {
+    text-align: center;
+    font-size: small;
+    color: #d9c3b0;
+
+}
+
+.about img {
+    display: inline-block;
+    width: 120px;
+    border-radius: 50%;
+    margin: 0 10px 5px 0;
+}
+
+.about .content {
+    margin-top: 10px;
+    display: inline-block;
+    width: 60%;
+
+}
+
+.button {
+    display: inline-block;
+    background-color: #5c3a2e;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin-block: 10px;
+}
+
+.button a {
+    color: white;
+    text-decoration: none;
+
+}
+
+.about p {
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+
+}
+
+.about p span {
+    font-weight: bolder;
+
+}
+
+.skills {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+}
+
+.skillsintro {
+    font-size: 15px;
+    color: #6b5b52;
+    margin-bottom: 20px;
+}
+
+.skill {
+
+    width: 25%;
+    background-color: #faf6f1;
+    border-radius: 10px;
+    padding: 15px;
+    margin-inline: 2%;
+}
+
+.skill h3 {
+    color: #8a5f45;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.skill p {
+    font-size: 13px;
+}
+
+.job-icon {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 10px;
+}
+
+.job {
+    background-color: #faf6f1;
+    border-left: 4px solid #8a5f45;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.job-icon img {
+    display: inline-block;
+    width: 40px;
+}
+
+.job-body {
+    display: inline-block;
+    width: 85%;
+
+}
+
+.job h3 {
+    color: #8a5f45;
+
+    font-size: 16px;
+    margin-bottom: 4px;
+
+}
+
+
+.contact p {
+    margin-bottom: 10px;
+}
+
+.contact {
+    background-color: #5c3a2e;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 20px;
+
+}
+
+.contact h2 {
+    color: white;
+    font-size: 24px;
+}
+
+.contact p {
+    color: #d9c3b0;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.contact a {
+    display: inline-block;
+    background-color: #8a5f45;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-right: 8px;
+    text-decoration: none;
+}
+
+.footer {
+    background-color: #3d271f;
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+    color: #d9c3b0;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
